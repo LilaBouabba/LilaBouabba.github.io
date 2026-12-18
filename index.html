@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lila Bouabba — Data Scientist &amp; IA appliquée</title>
+<meta name="description" content="Portfolio de Lila Bouabba — Data Scientist, machine learning, agents LLM, géospatial. Alternante Data &amp; IA, M2 Informatique ILSEN, Avignon.">
+<meta name="author" content="Lila Bouabba">
+<meta name="theme-color" content="#0B0F1A">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lila Bouabba — Data Scientist &amp; IA appliquée">
+<meta property="og:description" content="Machine learning, agents LLM, analyse géospatiale. Je transforme des questions métier en modèles et en applications qui tournent.">
+<meta property="og:image" content="https://lilabouabba.github.io/assets/img/og-cover.png">
+<meta property="og:url" content="https://lilabouabba.github.io/">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://lilabouabba.github.io/">
+
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- Dégradés partagés par toutes les illustrations SVG de la page -->
+<svg class="svg-defs" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="var(--accent)"/>
+      <stop offset="100%" stop-color="var(--accent-2)"/>
+    </linearGradient>
+    <linearGradient id="gB" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%"   stop-color="var(--accent-2)"/>
+      <stop offset="100%" stop-color="var(--accent-3)"/>
+    </linearGradient>
+    <radialGradient id="gGlow">
+      <stop offset="0%"   stop-color="var(--accent)" stop-opacity=".40"/>
+      <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
+
+<a class="skip-link" href="#main" data-i18n="a11y.skip">Aller au contenu</a>
+<div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+<div class="spotlight" aria-hidden="true"></div>
+
+<!-- ======================= NAV ======================= -->
+<header class="nav" id="nav">
+  <a class="brand" href="#hero" aria-label="Lila Bouabba — accueil">
+    <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+      <rect x="2" y="2" width="44" height="44" rx="13" fill="none" stroke="url(#gA)" stroke-width="2"/>
+      <circle class="brand__dot" cx="16" cy="32" r="3.2" fill="url(#gA)"/>
+      <circle class="brand__dot" cx="24" cy="20" r="3.2" fill="url(#gA)"/>
+      <circle class="brand__dot" cx="33" cy="26" r="3.2" fill="url(#gA)"/>
+      <path d="M16 32 L24 20 L33 26" fill="none" stroke="url(#gA)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".55"/>
+    </svg>
+    <span class="brand__text">Lila&nbsp;Bouabba</span>
+  </a>
+
+  <nav class="nav__links" id="navLinks" aria-label="Navigation principale">
+    <a href="#about"     data-i18n="nav.about">À propos</a>
+    <a href="#experience"data-i18n="nav.exp">Parcours</a>
+    <a href="#work"      data-i18n="nav.work">Entreprise</a>
+    <a href="#academic"  data-i18n="nav.academic">Académique</a>
+    <a href="#skills"    data-i18n="nav.skills">Compétences</a>
+    <a href="#contact"   data-i18n="nav.contact">Contact</a>
+  </nav>
+
+  <div class="nav__actions">
+    <button class="lang-toggle" id="langToggle" type="button" aria-label="Changer de langue">
+      <span class="lang-toggle__opt is-on" data-lang="fr">FR</span>
+      <span class="lang-toggle__sep">/</span>
+      <span class="lang-toggle__opt" data-lang="en">EN</span>
+    </button>
+    <button class="icon-btn" id="themeToggle" type="button" aria-label="Changer de thème">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><g class="rays"><path d="M12 2.5v2.4M12 19.1v2.4M4.2 12H1.8M22.2 12h-2.4M6.5 6.5 4.8 4.8M19.2 19.2l-1.7-1.7M17.5 6.5l1.7-1.7M4.8 19.2l1.7-1.7"/></g></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7Z"/></svg>
+    </button>
+    <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ======================= HERO ======================= -->
+<section id="hero" class="hero">
+  <div class="aurora" aria-hidden="true">
+    <span class="aurora__blob a1"></span>
+    <span class="aurora__blob a2"></span>
+    <span class="aurora__blob a3"></span>
+    <span class="aurora__grid"></span>
+  </div>
+
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="hero__kicker reveal">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span data-i18n="hero.kicker">Data Scientist · Machine Learning · IA appliquée</span>
+      </p>
+
+      <h1 class="hero__name reveal" data-delay="1">Lila Bouabba</h1>
+
+      <p class="hero__roles reveal" data-delay="2">
+        <span class="hero__roles-prefix" data-i18n="hero.rolesPrefix">Je travaille sur</span>
+        <span class="rotator" id="rotator" aria-live="polite"><span class="rotator__word">des modèles prédictifs</span></span>
+      </p>
+
+      <p class="hero__tagline reveal" data-delay="3" data-i18n="hero.tagline">
+        Je transforme des questions métier en modèles, en cartes et en applications qui tournent vraiment —
+        du cadrage avec les équipes jusqu'à la mise en production.
+      </p>
+
+      <div class="hero__badges reveal" data-delay="4">
+        <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>Avignon&nbsp;(84)</span>
+        <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7.5" width="18" height="12.5" rx="2.5"/><path d="M8.5 7.5V5.8A1.8 1.8 0 0 1 10.3 4h3.4a1.8 1.8 0 0 1 1.8 1.8v1.7"/></svg><span data-i18n="hero.badge.work">Alternance Data &amp; IA</span></span>
+        <span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.2 12 4.6l9 4.6-9 4.6-9-4.6Z"/><path d="M7 11.6v4.2c0 1.5 2.2 2.7 5 2.7s5-1.2 5-2.7v-4.2"/></svg><span data-i18n="hero.badge.school">M2 Informatique — ILSEN</span></span>
+      </div>
+
+      <div class="hero__cta reveal" data-delay="5">
+        <a class="btn btn--primary" href="#work">
+          <span data-i18n="hero.cta.work">Voir mes projets</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#contact" data-i18n="hero.cta.contact">Me contacter</a>
+      </div>
+    </div>
+
+    <!-- ---------- Illustration principale animée ---------- -->
+    <div class="hero__art reveal" data-delay="3" aria-hidden="true">
+      <svg class="art-constellation" viewBox="0 0 520 480" role="img">
+        <circle cx="260" cy="240" r="190" fill="url(#gGlow)"/>
+
+        <!-- anneaux « isochrones » -->
+        <g class="rings" fill="none" stroke="url(#gA)" stroke-linecap="round">
+          <path class="ring r1" stroke-width="1.6" stroke-dasharray="7 11" opacity=".75"
+                d="M260 92c62 0 118 30 140 78 22 48 10 108-30 146-40 38-104 52-158 36-54-16-98-62-104-118-6-56 28-114 82-134 22-8 46-8 70-8Z"/>
+          <path class="ring r2" stroke-width="1.5" stroke-dasharray="5 13" opacity=".5"
+                d="M260 134c48 0 92 24 110 62 18 38 8 86-24 116-32 30-82 42-124 28-42-14-76-50-80-94-4-44 22-90 66-106 16-6 34-6 52-6Z"/>
+          <path class="ring r3" stroke-width="1.4" stroke-dasharray="3 10" opacity=".4"
+                d="M260 176c34 0 66 18 78 46 12 28 6 62-18 84-24 22-58 30-88 20-30-10-54-36-57-68-3-32 16-64 47-76 12-4 24-6 38-6Z"/>
+        </g>
+
+        <!-- trame routière -->
+        <g class="roads" stroke="currentColor" stroke-width="1" opacity=".13">
+          <path d="M60 180h400M60 240h400M60 300h400M160 60v360M260 60v360M360 60v360"/>
+          <path d="M60 120 460 360M460 120 60 360"/>
+        </g>
+
+        <!-- arêtes du graphe -->
+        <g class="edges" fill="none" stroke="url(#gB)" stroke-width="1.8" stroke-linecap="round">
+          <path class="edge" id="e1" d="M150 320 L236 244"/>
+          <path class="edge" id="e2" d="M236 244 L352 196"/>
+          <path class="edge" id="e3" d="M236 244 L300 350"/>
+          <path class="edge" id="e4" d="M352 196 L404 294"/>
+          <path class="edge" id="e5" d="M150 320 L300 350"/>
+          <path class="edge" id="e6" d="M236 244 L196 138"/>
+          <path class="edge" id="e7" d="M196 138 L352 196"/>
+        </g>
+
+        <!-- impulsions qui circulent -->
+        <g class="pulses" fill="var(--accent-3)">
+          <circle class="pulse p1" r="3.4"><animateMotion dur="4.2s" repeatCount="indefinite"><mpath href="#e2"/></animateMotion></circle>
+          <circle class="pulse p2" r="3"  ><animateMotion dur="5.4s" repeatCount="indefinite" begin="1.1s"><mpath href="#e5"/></animateMotion></circle>
+          <circle class="pulse p3" r="2.8"><animateMotion dur="6s"   repeatCount="indefinite" begin="2.3s"><mpath href="#e7"/></animateMotion></circle>
+        </g>
+
+        <!-- nœuds -->
+        <g class="nodes">
+          <g class="node n1"><circle cx="236" cy="244" r="13" fill="url(#gA)"/><circle class="halo" cx="236" cy="244" r="13" fill="none" stroke="var(--accent)" stroke-width="1.6"/></g>
+          <g class="node n2"><circle cx="352" cy="196" r="9"  fill="url(#gB)"/><circle class="halo" cx="352" cy="196" r="9"  fill="none" stroke="var(--accent-2)" stroke-width="1.5"/></g>
+          <g class="node n3"><circle cx="150" cy="320" r="8"  fill="url(#gA)"/><circle class="halo" cx="150" cy="320" r="8"  fill="none" stroke="var(--accent)" stroke-width="1.5"/></g>
+          <g class="node n4"><circle cx="300" cy="350" r="7"  fill="url(#gB)"/></g>
+          <g class="node n5"><circle cx="404" cy="294" r="6"  fill="url(#gA)"/></g>
+          <g class="node n6"><circle cx="196" cy="138" r="6.5"fill="url(#gB)"/></g>
+        </g>
+
+        <!-- mini-graphe « prédit vs réel » -->
+        <g class="mini-chart" transform="translate(44 44)">
+          <rect x="0" y="0" width="128" height="86" rx="10" class="card-bg"/>
+          <path d="M12 68 L32 54 L52 58 L72 38 L92 44 L112 22" fill="none" stroke="url(#gA)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="spark"/>
+          <path d="M12 74 L32 66 L52 62 L72 52 L92 50 L112 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity=".35" stroke-dasharray="4 4"/>
+          <circle cx="112" cy="22" r="3.4" fill="var(--accent-3)" class="spark-dot"/>
+        </g>
+
+        <!-- mini-carte « document + citation » -->
+        <g class="mini-doc" transform="translate(348 368)">
+          <rect x="0" y="0" width="124" height="80" rx="10" class="card-bg"/>
+          <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".4">
+            <path d="M14 20h70M14 32h84M14 44h52"/>
+          </g>
+          <path d="M14 58h40" stroke="var(--accent-3)" stroke-width="2.6" stroke-linecap="round" class="doc-cite"/>
+          <circle cx="104" cy="58" r="7" fill="none" stroke="var(--accent-2)" stroke-width="1.8" class="doc-ring"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <a class="hero__scroll" href="#about" aria-hidden="true">
+    <span class="hero__mouse"><span></span></span>
+  </a>
+</section>
+
+<!-- ======================= À PROPOS ======================= -->
+<section id="about" class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <span class="section__num">01</span>
+      <h2 class="section__title" data-i18n="about.title">À propos</h2>
+      <p class="section__sub" data-i18n="about.sub">Ce que je cherche à faire avec la donnée</p>
+    </header>
+
+    <div class="about__grid">
+      <div class="about__text">
+        <p class="reveal" data-i18n="about.p1">
+          Étudiante en <strong>M2 Informatique (ILSEN)</strong> à Avignon Université, je suis alternante
+          dans l'équipe <strong>Data &amp; IA</strong> de Quadient depuis septembre 2025.
+          Mon travail commence rarement par un algorithme : il commence par une question métier mal posée,
+          que j'aide à reformuler jusqu'à ce qu'elle devienne mesurable.
+        </p>
+        <p class="reveal" data-delay="1" data-i18n="about.p2">
+          Ensuite viennent les données — souvent incomplètes —, les modèles, et surtout la restitution :
+          un résultat qui ne se comprend pas ne sert à personne. J'aime autant construire un modèle
+          de prévision qu'une interface qui le rend utilisable, et je vais jusqu'au déploiement.
+        </p>
+        <p class="reveal" data-delay="2" data-i18n="about.p3">
+          Mes terrains de jeu : <strong>machine learning</strong> et statistiques appliquées,
+          <strong>analyse géospatiale</strong>, et depuis un an les <strong>agents LLM</strong> —
+          avec une obsession constante pour la traçabilité : d'où vient ce chiffre, d'où vient cette phrase.
+        </p>
+      </div>
+
+      <ul class="about__stats">
+        <li class="stat reveal" data-delay="1">
+          <span class="stat__value" data-count="2">0</span><span class="stat__plus" data-i18n="about.stat1u">ans</span>
+          <span class="stat__label" data-i18n="about.stat1">d'alternance en R&amp;D Data &amp; IA</span>
+        </li>
+        <li class="stat reveal" data-delay="2">
+          <span class="stat__value" data-count="4">0</span>
+          <span class="stat__label" data-i18n="about.stat2">projets menés en entreprise, du cadrage au déploiement</span>
+        </li>
+        <li class="stat reveal" data-delay="3">
+          <span class="stat__value" data-count="6">0</span><span class="stat__plus" data-i18n="about.stat3u">langages</span>
+          <span class="stat__label" data-i18n="about.stat3">Python, SQL, R, Java, TypeScript, Rust</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PARCOURS ======================= -->
+<section id="experience" class="section section--alt">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <span class="section__num">02</span>
+      <h2 class="section__title" data-i18n="exp.title">Parcours</h2>
+      <p class="section__sub" data-i18n="exp.sub">Expérience professionnelle et formation</p>
+    </header>
+
+    <div class="timeline">
+      <span class="timeline__rail" aria-hidden="true"><i id="railFill"></i></span>
+
+      <article class="tl-item reveal">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-date" data-i18n="exp.q.date">Sept. 2025 — Août 2027</p>
+        <h3 class="tl-role" data-i18n="exp.q.role">Apprentie Data Scientist / Développeuse IA</h3>
+        <p class="tl-org">Quadient — Lockers R&amp;D, équipe Data &amp; IA <span class="tl-loc">· Avignon</span></p>
+        <p class="tl-desc" data-i18n="exp.q.desc">
+          Alternance en R&amp;D : cadrage avec le métier, modèles de prévision et de segmentation,
+          enrichissement géospatial, agents LLM, et mise en production des travaux (API, CI/CD, conteneurs).
+        </p>
+        <ul class="chips">
+          <li>Python</li><li>scikit-learn</li><li>GeoPandas</li><li>LangGraph</li><li>FastAPI</li><li>Docker</li>
+        </ul>
+      </article>
+
+      <article class="tl-item reveal" data-delay="1">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-date">2025</p>
+        <h3 class="tl-role" data-i18n="exp.apui.role">Stage de fin de Licence — IA générative</h3>
+        <p class="tl-org">Avignon Université — service APUI <span class="tl-loc">· Avignon</span></p>
+        <p class="tl-desc" data-i18n="exp.apui.desc">
+          Projet « IA générative pour soutenir les apprentissages » : exploration des usages pédagogiques
+          des modèles de langage et de leurs limites.
+        </p>
+        <ul class="chips"><li>LLM</li><li>Prompting</li><li>Pédagogie numérique</li></ul>
+      </article>
+
+      <article class="tl-item reveal" data-delay="2">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-date">2025 — 2027</p>
+        <h3 class="tl-role">Master Informatique — ILSEN</h3>
+        <p class="tl-org" data-i18n="exp.m2.org">CERI, Avignon Université — en alternance <span class="tl-loc">· Avignon</span></p>
+        <p class="tl-desc" data-i18n="exp.m2.desc">
+          Ingénierie du Logiciel de la Société Numérique : génie logiciel, architectures web,
+          traitement du document numérique, programmation parallèle, cybersécurité, gouvernance des données.
+        </p>
+      </article>
+
+      <article class="tl-item reveal" data-delay="3">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-date">2025</p>
+        <h3 class="tl-role">Licence Informatique</h3>
+        <p class="tl-org">Avignon Université <span class="tl-loc">· Avignon</span></p>
+        <p class="tl-desc" data-i18n="exp.l3.desc">
+          Intelligence artificielle, data science, analyse de données, systèmes et réseaux, développement web.
+        </p>
+      </article>
+
+      <article class="tl-item reveal" data-delay="4">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-date" data-i18n="exp.usthb.date">2 années</p>
+        <h3 class="tl-role">Mathématiques et Informatique</h3>
+        <p class="tl-org">USTHB — Université des Sciences et de la Technologie Houari Boumediene <span class="tl-loc">· Alger</span></p>
+      </article>
+
+      <article class="tl-item tl-item--muted reveal" data-delay="5">
+        <span class="tl-dot" aria-hidden="true"></span>
+        <p class="tl-date">2022 — 2025</p>
+        <h3 class="tl-role" data-i18n="exp.jobs.role">Jobs étudiants — en parallèle des études</h3>
+        <p class="tl-desc" data-i18n="exp.jobs.desc">
+          Flunch (caisse, accueil, service client) et Bateaux Parisiens (vente de billets,
+          conseil à une clientèle internationale). Le sens du client, appris debout.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PROJETS ENTREPRISE ======================= -->
+<section id="work" class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <span class="section__num">03</span>
+      <h2 class="section__title" data-i18n="work.title">Projets en entreprise</h2>
+      <p class="section__sub" data-i18n="work.sub">Quadient — Lockers R&amp;D, équipe Data &amp; IA</p>
+    </header>
+
+    <p class="notice reveal">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 20 7v5.6c0 4.4-3.2 7.6-8 8.9-4.8-1.3-8-4.5-8-8.9V7l8-3.5Z"/><path d="M9.5 12.2l1.9 1.9 3.6-3.9"/></svg>
+      <span data-i18n="work.notice">
+        Projets réalisés en entreprise. Les descriptions restent volontairement générales :
+        aucune donnée, aucun code, aucun chiffre ni nom de client n'est publié ici.
+        Je peux en parler plus précisément en entretien, dans le cadre prévu.
+      </span>
+    </p>
+
+    <div class="cards">
+
+      <!-- DocuAgent -->
+      <article class="card reveal" data-tilt>
+        <div class="card__art">
+          <svg viewBox="0 0 400 200" aria-hidden="true">
+            <rect class="art-bg" x="0" y="0" width="400" height="200" rx="16"/>
+            <g class="art-agents">
+              <g class="orbiter o1"><circle cx="110" cy="62" r="17" fill="url(#gA)"/><path d="M104 62h12M110 56v12" stroke="var(--card-bg)" stroke-width="2.2" stroke-linecap="round"/></g>
+              <g class="orbiter o2"><circle cx="110" cy="138" r="14" fill="url(#gB)"/><path d="M105 138h10" stroke="var(--card-bg)" stroke-width="2.2" stroke-linecap="round"/></g>
+              <g class="orbiter o3"><circle cx="58" cy="100" r="12" fill="url(#gA)" opacity=".75"/></g>
+            </g>
+            <path class="flow" d="M127 62 C 180 62, 190 92, 236 92" fill="none" stroke="url(#gA)" stroke-width="2" stroke-dasharray="5 6"/>
+            <path class="flow f2" d="M124 138 C 180 138, 190 112, 236 112" fill="none" stroke="url(#gB)" stroke-width="2" stroke-dasharray="5 6"/>
+            <g transform="translate(240 40)">
+              <rect x="0" y="0" width="118" height="124" rx="10" class="card-paper"/>
+              <g stroke="currentColor" stroke-width="2.6" stroke-linecap="round" opacity=".38">
+                <path d="M16 26h74M16 42h86M16 58h58M16 88h74M16 104h44"/>
+              </g>
+              <path class="cite-line" d="M16 72h50" stroke="var(--accent-3)" stroke-width="3" stroke-linecap="round"/>
+              <g class="cite-badge"><circle cx="96" cy="72" r="9" fill="none" stroke="var(--accent-3)" stroke-width="2"/><path d="M96 68v5M96 76.5v.5" stroke="var(--accent-3)" stroke-width="2" stroke-linecap="round"/></g>
+            </g>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="card__meta"><span class="card__date" data-i18n="work.p1.date">Depuis sept. 2026</span></p>
+          <h3 class="card__title">DocuAgent</h3>
+          <p class="card__sub" data-i18n="work.p1.sub">Guides utilisateurs générés par une équipe d'agents IA</p>
+          <p class="card__desc" data-i18n="work.p1.desc">
+            À partir des tickets d'une nouvelle fonctionnalité, produire automatiquement un brouillon de
+            documentation destiné aux utilisateurs finaux. Plusieurs agents se répartissent le travail :
+            identifier les sujets à couvrir, chercher l'information dans la documentation produit,
+            repérer ce qui manque, puis rédiger. Chaque passage renvoie à sa source exacte —
+            le document reste vérifiable — et le ton s'adapte au lecteur.
+            Livré en application complète : API, traitement en arrière-plan, suivi en direct, interface et tests.
+          </p>
+          <ul class="chips"><li>LangChain</li><li>LangGraph</li><li>AWS Bedrock</li><li>FastAPI</li><li>Next.js</li><li>pytest</li></ul>
+        </div>
+      </article>
+
+      <!-- Isochrones -->
+      <article class="card reveal" data-delay="1" data-tilt>
+        <div class="card__art">
+          <svg viewBox="0 0 400 200" aria-hidden="true">
+            <rect class="art-bg" x="0" y="0" width="400" height="200" rx="16"/>
+            <g class="art-streets" stroke="currentColor" stroke-width="1.1" opacity=".16">
+              <path d="M20 54h360M20 100h360M20 146h360M92 14v172M176 14v172M260 14v172M330 14v172"/>
+              <path d="M20 20 200 100M380 20 200 100M20 180 200 100M380 180 200 100"/>
+            </g>
+            <g fill="none" stroke-linejoin="round">
+              <path class="iso iso3" d="M200 24c58 0 112 24 134 60 22 36 10 82-30 106-40 24-104 28-152 12-48-16-84-54-82-96 2-42 44-78 94-82 12-1 24 0 36 0Z" stroke="url(#gA)" stroke-width="1.6" opacity=".4"/>
+              <path class="iso iso2" d="M200 52c40 0 78 16 92 42 14 26 6 58-22 74-28 16-74 18-106 8-32-10-58-38-56-66 2-28 30-54 66-57 9-1 17-1 26-1Z" stroke="url(#gA)" stroke-width="1.8" opacity=".62"/>
+              <path class="iso iso1" d="M200 80c22 0 44 9 52 24 8 15 3 33-13 42-16 9-42 10-60 5-18-6-33-22-32-38 1-16 17-31 38-33 5 0 10 0 15 0Z" stroke="url(#gB)" stroke-width="2.2" opacity=".9"/>
+            </g>
+            <g class="iso-center"><circle cx="200" cy="100" r="8" fill="url(#gB)"/><circle class="halo" cx="200" cy="100" r="8" fill="none" stroke="var(--accent-2)" stroke-width="1.6"/></g>
+            <g class="iso-labels" font-size="11" font-family="JetBrains Mono, monospace" fill="currentColor" opacity=".55">
+              <text x="214" y="86">5'</text><text x="258" y="60">10'</text><text x="300" y="38">15'</text>
+            </g>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="card__meta"><span class="card__date" data-i18n="work.p2.date">Avr. — Août 2026</span></p>
+          <h3 class="card__title" data-i18n="work.p2.title">Enrichissement géospatial par isochrones</h3>
+          <p class="card__sub" data-i18n="work.p2.sub">Estimer le potentiel d'un emplacement par ce qui est réellement accessible</p>
+          <p class="card__desc" data-i18n="work.p2.desc">
+            Un rayon de 500 m ne dit rien d'une rivière, d'une voie ferrée ou d'un sens interdit.
+            J'ai reconstruit les graphes routiers et piétons depuis OpenStreetMap, calculé les zones
+            atteignables en 5, 10 et 15 minutes (Dijkstra), puis croisé ces zones avec la population,
+            le bâti et les commerces. Traitement parallélisé pour tenir le volume.
+            Résultat : une amélioration nette du modèle d'évaluation des nouveaux emplacements,
+            prolongée par une approche CNN.
+          </p>
+          <ul class="chips"><li>GeoPandas</li><li>NetworkX</li><li>DuckDB</li><li>OpenStreetMap</li><li>multiprocessing</li></ul>
+        </div>
+      </article>
+
+      <!-- PCA / performance réseau -->
+      <article class="card reveal" data-delay="2" data-tilt>
+        <div class="card__art">
+          <svg viewBox="0 0 400 200" aria-hidden="true">
+            <rect class="art-bg" x="0" y="0" width="400" height="200" rx="16"/>
+            <g stroke="currentColor" stroke-width="1.2" opacity=".25">
+              <path d="M48 168h308M48 168V26"/>
+            </g>
+            <g class="art-hulls" fill="none" stroke-width="1.6" stroke-dasharray="6 6">
+              <path d="M92 142c18-26 58-34 82-16 24 18 14 50-14 58-28 8-82-14-68-42Z" stroke="var(--accent)"  opacity=".55"/>
+              <path d="M214 76c20-24 64-26 84-4 20 22 6 54-24 60-30 6-78-30-60-56Z"  stroke="var(--accent-2)" opacity=".55"/>
+            </g>
+            <g class="art-points" fill="url(#gA)">
+              <circle class="pt" cx="112" cy="150" r="4"/><circle class="pt" cx="132" cy="134" r="4"/>
+              <circle class="pt" cx="104" cy="128" r="4"/><circle class="pt" cx="150" cy="152" r="4"/>
+              <circle class="pt" cx="128" cy="158" r="4"/><circle class="pt" cx="162" cy="130" r="4"/>
+            </g>
+            <g class="art-points" fill="url(#gB)">
+              <circle class="pt" cx="244" cy="92" r="4"/><circle class="pt" cx="266" cy="74" r="4"/>
+              <circle class="pt" cx="286" cy="88" r="4"/><circle class="pt" cx="258" cy="106" r="4"/>
+              <circle class="pt" cx="298" cy="64" r="4"/><circle class="pt" cx="226" cy="74" r="4"/>
+            </g>
+            <path class="axis-1" d="M70 158 L330 46" fill="none" stroke="var(--accent-3)" stroke-width="2.2" stroke-linecap="round"/>
+            <path class="axis-2" d="M150 40 L236 170" fill="none" stroke="var(--accent-3)" stroke-width="1.6" stroke-linecap="round" opacity=".5" stroke-dasharray="5 5"/>
+            <text x="334" y="42" font-size="11" font-family="JetBrains Mono, monospace" fill="var(--accent-3)" opacity=".8">PC1</text>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="card__meta"><span class="card__date" data-i18n="work.p3.date">Janv. — Juin 2026</span></p>
+          <h3 class="card__title" data-i18n="work.p3.title">Performance du réseau — ACP &amp; modèles miroir</h3>
+          <p class="card__sub" data-i18n="work.p3.sub">Pourquoi certains sites performent mieux, et comment les comparer équitablement</p>
+          <p class="card__desc" data-i18n="work.p3.desc">
+            Comparer un site d'un pays à l'autre n'a de sens qu'à environnement comparable.
+            J'ai croisé l'activité réelle avec l'environnement des sites, réduit la redondance
+            entre variables (VIF, corrélations, ACP), puis entraîné des modèles de régression
+            qui servent de « miroir » : l'écart entre le prédit et le réel révèle le potentiel
+            d'un nouveau site, le risque d'instabilité et le bon dimensionnement.
+            Une segmentation non supervisée complète la lecture.
+          </p>
+          <ul class="chips"><li>scikit-learn</li><li>statsmodels</li><li>Random Forest</li><li>Gradient Boosting</li><li>K-Means</li><li>DBSCAN</li></ul>
+        </div>
+      </article>
+
+      <!-- Assistant IA interne -->
+      <article class="card reveal" data-delay="3" data-tilt>
+        <div class="card__art">
+          <svg viewBox="0 0 400 200" aria-hidden="true">
+            <rect class="art-bg" x="0" y="0" width="400" height="200" rx="16"/>
+            <g transform="translate(34 36)">
+              <rect class="card-paper" x="0" y="0" width="96" height="128" rx="8"/>
+              <rect class="card-paper" x="12" y="-10" width="96" height="128" rx="8" opacity=".55"/>
+              <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".3" transform="translate(12 -10)">
+                <path d="M16 28h62M16 44h70M16 60h40M16 76h62"/>
+              </g>
+            </g>
+            <g class="search-ring" transform="translate(146 104)">
+              <circle cx="0" cy="0" r="24" fill="none" stroke="url(#gA)" stroke-width="3"/>
+              <path d="M17 17 L34 34" stroke="url(#gA)" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <g transform="translate(224 44)">
+              <rect class="bubble b1" x="0"  y="0"  width="140" height="38" rx="12"/>
+              <rect class="bubble b2" x="24" y="48" width="116" height="34" rx="12"/>
+              <rect class="bubble b3" x="0"  y="92" width="150" height="46" rx="12"/>
+              <g fill="var(--accent-2)" class="typing">
+                <circle class="td t1" cx="52" cy="65" r="3.4"/><circle class="td t2" cx="66" cy="65" r="3.4"/><circle class="td t3" cx="80" cy="65" r="3.4"/>
+              </g>
+              <g stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".35">
+                <path d="M16 14h92M16 24h58M16 106h110M16 118h78"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <div class="card__body">
+          <p class="card__meta"><span class="card__date" data-i18n="work.p4.date">Sept. 2025 — Janv. 2026</span></p>
+          <h3 class="card__title" data-i18n="work.p4.title">Assistant IA interne</h3>
+          <p class="card__sub" data-i18n="work.p4.sub">Trouver vite une réponse claire dans une documentation technique volumineuse</p>
+          <p class="card__desc" data-i18n="work.p4.desc">
+            Un système agentique à deux rôles : un agent qui cherche, un agent qui synthétise.
+            L'intérêt n'était pas la démo mais la mesure — j'ai évalué les réponses sur des
+            conversations réelles pour guider les améliorations, et construit un tableau de bord
+            de KPI pour suivre l'adoption dans la durée.
+          </p>
+          <ul class="chips"><li>Strands (AWS)</li><li>RAG</li><li>FastAPI</li><li>React</li><li>OpenShift</li></ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PROJETS ACADÉMIQUES ======================= -->
+<section id="academic" class="section section--alt">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <span class="section__num">04</span>
+      <h2 class="section__title" data-i18n="acad.title">Projets académiques</h2>
+      <p class="section__sub" data-i18n="acad.sub">Licence &amp; Master Informatique — Avignon Université</p>
+    </header>
+
+    <div class="cards cards--3">
+
+      <article class="card card--sm reveal" data-tilt>
+        <div class="card__art card__art--sm">
+          <svg viewBox="0 0 400 180" aria-hidden="true">
+            <rect class="art-bg" x="0" y="0" width="400" height="180" rx="16"/>
+            <g class="tokens">
+              <rect class="tok" x="26"  y="30" width="66" height="24" rx="7"/>
+              <rect class="tok" x="100" y="30" width="48" height="24" rx="7"/>
+              <rect class="tok" x="156" y="30" width="74" height="24" rx="7"/>
+            </g>
+            <g stroke="url(#gA)" stroke-width="1.8" fill="none" class="vec-arrows" stroke-linecap="round">
+              <path d="M60 62 L140 96"/><path d="M124 62 L152 96"/><path d="M192 62 L176 96"/>
+            </g>
+            <g class="proj-points">
+              <circle cx="268" cy="62"  r="5" fill="url(#gA)" class="pt"/>
+              <circle cx="306" cy="86"  r="5" fill="url(#gB)" class="pt"/>
+              <circle cx="284" cy="112" r="5" fill="url(#gA)" class="pt"/>
+              <circle cx="332" cy="118" r="5" fill="url(#gB)" class="pt"/>
+              <circle cx="246" cy="104" r="5" fill="url(#gA)" class="pt"/>
+              <circle cx="318" cy="52"  r="5" fill="url(#gB)" class="pt"/>
+              <circle cx="352" cy="88"  r="4" fill="var(--accent-3)" class="pt"/>
+            </g>
+            <g class="sim-link" stroke="var(--accent-3)" stroke-width="1.6" stroke-dasharray="4 5" fill="none">
+              <path d="M268 62 L306 86"/><path d="M306 86 L284 112"/>
+            </g>
+            <text x="150" y="150" font-size="12" font-family="JetBrains Mono, monospace" fill="currentColor" opacity=".45">t-SNE / PCA</text>
+          </svg>
+        </div>
+        <div class="card__body">
+          <h3 class="card__title" data-i18n="acad.a1.title">Analyseur de texte sémantique</h3>
+          <p class="card__desc" data-i18n="acad.a1.desc">
+            Application web qui vectorise un texte, trouve les contenus les plus proches par similarité
+            et projette l'espace d'embeddings en 2D pour le rendre explorable.
+            Prétraitement NLTK, embeddings de phrases, API Flask et interface React/TypeScript.
+          </p>
+          <ul class="chips"><li>Flask</li><li>sentence-transformers</li><li>NLTK</li><li>scikit-learn</li><li>React</li></ul>
+        </div>
+      </article>
+
+      <article class="card card--sm reveal" data-delay="1" data-tilt>
+        <div class="card__art card__art--sm">
+          <svg viewBox="0 0 400 180" aria-hidden="true">
+            <rect class="art-bg" x="0" y="0" width="400" height="180" rx="16"/>
+            <g class="cnn-layers">
+              <rect class="layer l1" x="28"  y="44" width="56" height="92" rx="6"/>
+              <rect class="layer l2" x="100" y="56" width="42" height="68" rx="6"/>
+              <rect class="layer l3" x="158" y="66" width="32" height="48" rx="6"/>
+              <rect class="layer l4" x="206" y="74" width="22" height="32" rx="5"/>
+            </g>
+            <g stroke="url(#gA)" stroke-width="1.4" opacity=".5" fill="none">
+              <path d="M84 70 L100 76M84 110 L100 104M142 80 L158 82M142 100 L158 98M190 86 L206 86M190 94 L206 94"/>
+            </g>
+            <g class="cnn-out">
+              <rect class="out o1" x="266" y="52" width="104" height="22" rx="7"/>
+              <rect class="out o2" x="266" y="80" width="104" height="22" rx="7"/>
+              <rect class="out o3" x="266" y="108" width="104" height="22" rx="7"/>
+              <rect class="out-fill" x="266" y="80" width="78" height="22" rx="7" fill="url(#gB)"/>
+            </g>
+            <g class="scan-line"><path d="M28 44 L28 136" stroke="var(--accent-3)" stroke-width="2.4" stroke-linecap="round"/></g>
+          </svg>
+        </div>
+        <div class="card__body">
+          <h3 class="card__title" data-i18n="acad.a2.title">Classification d'images médicales</h3>
+          <p class="card__desc" data-i18n="acad.a2.desc">
+            Réseau dense contre réseau convolutif sur des coupes de scanner, en niveaux de gris.
+            Au-delà du score : comprendre d'où vient le sur-apprentissage et ce que le CNN capte
+            que le MLP ne voit pas.
+          </p>
+          <ul class="chips"><li>Keras</li><li>TensorFlow</li><li>CNN</li><li>NumPy</li></ul>
+        </div>
+      </article>
+
+      <article class="card card--sm reveal" data-delay="2" data-tilt>
+        <div class="card__art card__art--sm">
+          <svg viewBox="0 0 400 180" aria-hidden="true">
+            <rect class="art-bg" x="0" y="0" width="400" height="180" rx="16"/>
+            <g transform="translate(30 28)">
+              <rect class="card-paper" x="0" y="0" width="150" height="124" rx="9"/>
+              <g stroke="currentColor" stroke-width="2.6" stroke-linecap="round" opacity=".32">
+                <path d="M18 26h100M18 44h114M18 80h86M18 98h114"/>
+              </g>
+              <rect class="ner-tag n1" x="18" y="56" width="52" height="16" rx="5"/>
+              <rect class="ner-tag n2" x="78" y="56" width="38" height="16" rx="5"/>
+            </g>
+            <g class="verdict" transform="translate(228 48)">
+              <circle class="verdict-ring" cx="44" cy="44" r="40" fill="none" stroke="url(#gA)" stroke-width="3"/>
+              <path class="verdict-mark" d="M28 46 L40 58 L62 32" fill="none" stroke="var(--accent-2)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <g class="missing" fill="none" stroke="var(--accent-3)" stroke-width="2" stroke-linecap="round" opacity=".7">
+              <path d="M196 110 h18M205 101 v18"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card__body">
+          <h3 class="card__title" data-i18n="acad.a3.title">Data science &amp; NLP</h3>
+          <p class="card__desc" data-i18n="acad.a3.desc">
+            Série de travaux sur des jeux de données réels : traitement des valeurs manquantes,
+            détection de <em>fake news</em>, reconnaissance d'entités nommées.
+            L'occasion d'apprendre que la moitié du travail se joue avant le modèle.
+          </p>
+          <ul class="chips"><li>scikit-learn</li><li>NLTK</li><li>Hugging Face</li><li>pandas</li></ul>
+        </div>
+      </article>
+
+      <article class="card card--sm reveal" data-delay="3" data-tilt>
+        <div class="card__art card__art--sm">
+          <svg viewBox="0 0 400 180" aria-hidden="true">
+            <rect class="art-bg" x="0" y="0" width="400" height="180" rx="16"/>
+            <g class="shield-g" transform="translate(34 30)">
+              <path class="shield" d="M56 0 108 22v38c0 30-22 52-52 60C26 112 4 90 4 60V22L56 0Z" fill="none" stroke="url(#gA)" stroke-width="3"/>
+              <path class="shield-check" d="M34 60 L50 76 L80 42" fill="none" stroke="var(--accent-2)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <g transform="translate(180 36)">
+              <rect class="term" x="0" y="0" width="188" height="112" rx="9"/>
+              <g fill="currentColor" opacity=".35"><circle cx="16" cy="16" r="3.4"/><circle cx="28" cy="16" r="3.4"/><circle cx="40" cy="16" r="3.4"/></g>
+              <g stroke="var(--accent-2)" stroke-width="2.2" stroke-linecap="round" opacity=".8" class="term-lines">
+                <path class="tl1" d="M16 44h58"/><path class="tl2" d="M16 62h96"/><path class="tl3" d="M16 80h40"/>
+              </g>
+              <rect class="caret" x="62" y="73" width="8" height="14" rx="2" fill="var(--accent-3)"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card__body">
+          <h3 class="card__title" data-i18n="acad.a4.title">Cybersécurité offensive — labs &amp; rapport</h3>
+          <p class="card__desc" data-i18n="acad.a4.desc">
+            Module de sécurité du M2 : reconnaissance, scan, exploitation web (SSRF, injections, LFI/RFI),
+            élévation de privilèges, sur machines de laboratoire volontairement vulnérables.
+            Rendu sous forme de rapport de pentest structuré — la partie la plus formatrice.
+          </p>
+          <ul class="chips"><li>Nmap</li><li>Burp Suite</li><li>Metasploit</li><li>Reporting</li></ul>
+        </div>
+      </article>
+
+      <article class="card card--sm reveal" data-delay="4" data-tilt>
+        <div class="card__art card__art--sm">
+          <svg viewBox="0 0 400 180" aria-hidden="true">
+            <rect class="art-bg" x="0" y="0" width="400" height="180" rx="16"/>
+            <g class="tiles">
+              <g class="tile-row r1">
+                <rect x="40"  y="34" width="40" height="34" rx="6"/><rect x="88"  y="34" width="40" height="34" rx="6"/>
+                <rect x="136" y="34" width="40" height="34" rx="6"/><rect x="184" y="34" width="40" height="34" rx="6"/>
+              </g>
+              <g class="tile-row r2">
+                <rect x="40"  y="76" width="40" height="34" rx="6"/><rect x="88"  y="76" width="40" height="34" rx="6"/>
+                <rect x="136" y="76" width="40" height="34" rx="6"/><rect x="184" y="76" width="40" height="34" rx="6"/>
+              </g>
+              <g class="tile-row r3">
+                <rect x="40"  y="118" width="40" height="34" rx="6"/><rect x="88"  y="118" width="40" height="34" rx="6"/>
+                <rect x="136" y="118" width="40" height="34" rx="6"/><rect x="184" y="118" width="40" height="34" rx="6"/>
+              </g>
+            </g>
+            <g class="workers" transform="translate(268 34)">
+              <g class="worker w1"><rect x="0" y="0"  width="92" height="28" rx="8" fill="none" stroke="url(#gA)" stroke-width="2"/><rect class="wfill" x="4" y="4" width="40" height="20" rx="5" fill="url(#gA)"/></g>
+              <g class="worker w2"><rect x="0" y="42" width="92" height="28" rx="8" fill="none" stroke="url(#gB)" stroke-width="2"/><rect class="wfill" x="4" y="46" width="62" height="20" rx="5" fill="url(#gB)"/></g>
+              <g class="worker w3"><rect x="0" y="84" width="92" height="28" rx="8" fill="none" stroke="url(#gA)" stroke-width="2"/><rect class="wfill" x="4" y="88" width="26" height="20" rx="5" fill="url(#gA)"/></g>
+            </g>
+          </svg>
+        </div>
+        <div class="card__body">
+          <h3 class="card__title" data-i18n="acad.a5.title">Programmation parallèle</h3>
+          <p class="card__desc" data-i18n="acad.a5.desc">
+            Découper un traitement lourd en tuiles, le répartir sur plusieurs processus, partager la mémoire
+            sans se marcher dessus. Des notions que j'ai ensuite réutilisées pour tenir le volume
+            sur mes calculs géospatiaux.
+          </p>
+          <ul class="chips"><li>multiprocessing</li><li>mémoire partagée</li><li>traitement par tuiles</li></ul>
+        </div>
+      </article>
+
+      <article class="card card--sm reveal" data-delay="5" data-tilt>
+        <div class="card__art card__art--sm">
+          <svg viewBox="0 0 400 180" aria-hidden="true">
+            <rect class="art-bg" x="0" y="0" width="400" height="180" rx="16"/>
+            <g class="wave" stroke="url(#gA)" stroke-width="2.4" fill="none" stroke-linecap="round">
+              <path class="wv" d="M26 90 q 10 -34 20 0 t 20 0 t 20 -26 t 20 26 t 20 -40 t 20 40 t 20 -14 t 20 14"/>
+            </g>
+            <g class="bars">
+              <rect x="212" y="104" width="12" height="34" rx="4"/><rect x="230" y="78"  width="12" height="60" rx="4"/>
+              <rect x="248" y="92"  width="12" height="46" rx="4"/><rect x="266" y="58"  width="12" height="80" rx="4"/>
+              <rect x="284" y="86"  width="12" height="52" rx="4"/><rect x="302" y="68"  width="12" height="70" rx="4"/>
+              <rect x="320" y="100" width="12" height="38" rx="4"/><rect x="338" y="80"  width="12" height="58" rx="4"/>
+            </g>
+            <text x="212" y="44" font-size="12" font-family="JetBrains Mono, monospace" fill="currentColor" opacity=".45">MFCC</text>
+          </svg>
+        </div>
+        <div class="card__body">
+          <h3 class="card__title" data-i18n="acad.a6.title">Traitement du document numérique</h3>
+          <p class="card__desc" data-i18n="acad.a6.desc">
+            Reconnaissance automatique de la parole : extraction de coefficients cepstraux,
+            analyse par canaux, comparaison de mots-clés à des enregistrements inconnus.
+            Un bon rappel que le signal, avant d'être une donnée, est une physique.
+          </p>
+          <ul class="chips"><li>Python</li><li>Cepstre / MFCC</li><li>Traitement du signal</li></ul>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- autres projets, format compact -->
+    <h3 class="subhead reveal" data-i18n="acad.more">Également réalisés</h3>
+    <ul class="mini-grid">
+      <li class="mini reveal">
+        <span class="mini__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h10"/><circle cx="18.5" cy="17.5" r="2.6"/></svg></span>
+        <div><h4>Watch-and-Learn</h4><p data-i18n="acad.m1">Plateforme d'apprentissage par la vidéo : bibliothèque, suivi de progression, favoris, commentaires. React &amp; Tailwind, Node/Express, MongoDB, authentification JWT, conteneurisée.</p></div>
+      </li>
+      <li class="mini reveal" data-delay="1">
+        <span class="mini__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/><path d="M10.5 7h4a2.5 2.5 0 0 1 2.5 2.5v4"/></svg></span>
+        <div><h4 data-i18n="acad.m2.t">Patrons de conception &amp; refactoring</h4><p data-i18n="acad.m2">Série d'exercices Java : refactoring guidé, Builder, State, Observer. Apprendre à reconnaître le moment où un patron aide — et celui où il complique.</p></div>
+      </li>
+      <li class="mini reveal" data-delay="2">
+        <span class="mini__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8 3.5 12 7 16M17 8l3.5 4L17 16M14 5l-4 14"/></svg></span>
+        <div><h4 data-i18n="acad.m3.t">Services web &amp; Jakarta EE</h4><p data-i18n="acad.m3">APIs REST client/serveur, servlets, EJB et déploiement sur serveur d'applications. La plomberie qui fait tenir les applications d'entreprise.</p></div>
+      </li>
+      <li class="mini reveal" data-delay="3">
+        <span class="mini__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="7" height="6.5" rx="1.6"/><rect x="11" y="9" width="7" height="6.5" rx="1.6"/><rect x="7" y="2.8" width="7" height="5.4" rx="1.6"/><path d="M2 18.5c3.5 2.6 16.5 2.6 20 0"/></svg></span>
+        <div><h4>DevOps</h4><p data-i18n="acad.m4">Conteneurs et images, persistance des données, pipelines d'intégration continue. Ce qui transforme « ça marche chez moi » en « ça tourne ».</p></div>
+      </li>
+      <li class="mini reveal" data-delay="4">
+        <span class="mini__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5 4 12l5 8.5M15 3.5 20 12l-5 8.5"/><circle cx="12" cy="12" r="2.4"/></svg></span>
+        <div><h4 data-i18n="acad.m5.t">Jeu de rôle textuel en Rust</h4><p data-i18n="acad.m5">Un RPG en ligne de commande pour apprendre Rust par la contrainte : ownership, types algébriques, gestion d'erreurs explicite.</p></div>
+      </li>
+      <li class="mini reveal" data-delay="5">
+        <span class="mini__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 4.5 4 12l4.5 7.5M15.5 4.5 20 12l-4.5 7.5"/><path d="M10.5 16.5 13.5 7.5"/></svg></span>
+        <div><h4 data-i18n="acad.m6.t">XML, DTD &amp; SVG</h4><p data-i18n="acad.m6">Modélisation d'un document, validation par schéma, puis transformation vers un rendu graphique SVG. Les fondations du document structuré.</p></div>
+      </li>
+      <li class="mini reveal" data-delay="6">
+        <span class="mini__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5 9 12l4 4.5 3-4 4 7Z"/><circle cx="8" cy="6.5" r="2.4"/></svg></span>
+        <div><h4 data-i18n="acad.m7.t">Analyse de données en R</h4><p data-i18n="acad.m7">ACP, analyse factorielle discriminante, AFC, ACM et classification sur des jeux de données variés. Les statistiques avant le machine learning.</p></div>
+      </li>
+      <li class="mini reveal" data-delay="7">
+        <span class="mini__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.2v5l3.2 2"/></svg></span>
+        <div><h4 data-i18n="acad.m8.t">Fondamentaux de l'IA</h4><p data-i18n="acad.m8">Recherche de chemin, logique propositionnelle, réseaux bayésiens, algorithmes génétiques et apprentissage par renforcement (Q-learning). Les briques derrière le buzz.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ======================= COMPÉTENCES ======================= -->
+<section id="skills" class="section">
+  <div class="wrap">
+    <header class="section__head reveal">
+      <span class="section__num">05</span>
+      <h2 class="section__title" data-i18n="skills.title">Compétences techniques</h2>
+      <p class="section__sub" data-i18n="skills.sub">Les outils que j'utilise pour aller de la question au résultat</p>
+    </header>
+
+    <div class="skills">
+      <article class="skill-card reveal">
+        <h3><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6.5 3.5 12 8 17.5M16 6.5 20.5 12 16 17.5M13.5 4.5l-3 15"/></svg></span><span data-i18n="skills.g1">Langages</span></h3>
+        <ul class="chips chips--lg"><li>Python</li><li>SQL</li><li>R</li><li>Java</li><li>JavaScript / TypeScript</li><li>Rust</li></ul>
+      </article>
+
+      <article class="skill-card reveal" data-delay="1">
+        <h3><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12v6c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3v-6"/></svg></span><span data-i18n="skills.g2">Data &amp; Machine Learning</span></h3>
+        <ul class="chips chips--lg"><li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>statsmodels</li><li>TensorFlow / Keras</li><li>DuckDB</li><li>GeoPandas</li><li>matplotlib</li></ul>
+      </article>
+
+      <article class="skill-card reveal" data-delay="2">
+        <h3><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 18.5 9 9.5l3.8 5 2.6-3.6 5.1 7.6Z"/><circle cx="7.5" cy="5.8" r="2.3"/></svg></span><span data-i18n="skills.g3">Statistiques</span></h3>
+        <ul class="chips chips--lg"><li data-i18n="skills.s.reg">régression</li><li data-i18n="skills.s.corr">corrélations</li><li>VIF</li><li data-i18n="skills.s.pca">ACP</li><li>K-Means</li><li>DBSCAN</li><li>R² / MAE</li></ul>
+      </article>
+
+      <article class="skill-card reveal" data-delay="3">
+        <h3><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="6.5" r="2.2"/><circle cx="19" cy="6.5" r="2.2"/><circle cx="19" cy="17.5" r="2.2"/><path d="M7 7.8 9.8 10.6M16.8 7.8 14.2 10.5M16.9 16.3 14.2 13.6"/></svg></span><span data-i18n="skills.g4">IA générative</span></h3>
+        <ul class="chips chips--lg"><li>RAG</li><li data-i18n="skills.s.agents">agents LLM</li><li>LangChain</li><li>LangGraph</li><li>Strands</li><li>AWS Bedrock</li></ul>
+      </article>
+
+      <article class="skill-card reveal" data-delay="4">
+        <h3><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M3 9h18M7.5 13l2 2-2 2M12.5 17h4"/></svg></span><span data-i18n="skills.g5">Déploiement</span></h3>
+        <ul class="chips chips--lg"><li>Git</li><li>GitLab CI/CD</li><li>Docker</li><li>OpenShift</li><li>pytest</li><li>FastAPI</li><li>React</li><li>Next.js</li></ul>
+      </article>
+
+      <article class="skill-card reveal" data-delay="5">
+        <h3><span class="skill-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.6"/><path d="M3.4 12h17.2M12 3.4c2.3 2.4 3.5 5.4 3.5 8.6S14.3 18.2 12 20.6c-2.3-2.4-3.5-5.4-3.5-8.6S9.7 5.8 12 3.4Z"/></svg></span><span data-i18n="skills.g6">Langues</span></h3>
+        <ul class="chips chips--lg"><li data-i18n="skills.s.fr">Français — courant</li><li data-i18n="skills.s.en">Anglais — professionnel</li></ul>
+      </article>
+    </div>
+
+    <p class="interests reveal" data-i18n="skills.interests">
+      En dehors de l'écran : escalade, randonnée, basket, danse (zumba, salsa) et lecture.
+    </p>
+  </div>
+</section>
+
+<!-- ======================= CONTACT ======================= -->
+<section id="contact" class="section section--contact">
+  <div class="aurora aurora--soft" aria-hidden="true">
+    <span class="aurora__blob a1"></span>
+    <span class="aurora__blob a2"></span>
+  </div>
+  <div class="wrap contact">
+    <header class="section__head section__head--center reveal">
+      <span class="section__num">06</span>
+      <h2 class="section__title" data-i18n="contact.title">Travaillons ensemble</h2>
+      <p class="section__sub" data-i18n="contact.sub">
+        Ouverte aux échanges autour de la data science, du machine learning et de l'IA appliquée.
+      </p>
+    </header>
+
+    <div class="contact__links reveal" data-delay="1">
+      <a class="contact-link" href="mailto:lila.bouabba@alumni.univ-avignon.fr">
+        <span class="contact-link__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.8" y="5" width="18.4" height="14" rx="3"/><path d="M3.4 7.2 12 13.2l8.6-6"/></svg></span>
+        <span class="contact-link__body">
+          <span class="contact-link__label">Email</span>
+          <span class="contact-link__value">lila.bouabba@alumni.univ-avignon.fr</span>
+        </span>
+      </a>
+
+      <a class="contact-link" href="https://www.linkedin.com/in/VOTRE-PROFIL" target="_blank" rel="noopener noreferrer">
+        <span class="contact-link__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M7.5 10.5v6M7.5 7.6v.1M11.5 16.5v-6M11.5 13c0-1.4 1-2.5 2.4-2.5s2.6 1 2.6 2.6v3.4"/></svg></span>
+        <span class="contact-link__body">
+          <span class="contact-link__label">LinkedIn</span>
+          <span class="contact-link__value">linkedin.com/in/…</span>
+        </span>
+      </a>
+
+      <a class="contact-link" href="https://github.com/LilaBouabba" target="_blank" rel="noopener noreferrer">
+        <span class="contact-link__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.2 20.2v-2.6c-3 .6-3.7-1.3-3.7-1.3-.5-1.2-1.2-1.6-1.2-1.6-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.4-.3-5-1.2-5-5.4 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.3 10.3 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.8 1.1 3 0 4.2-2.6 5.1-5 5.4.4.3.8 1 .8 2.1v3.1"/></svg></span>
+        <span class="contact-link__body">
+          <span class="contact-link__label">GitHub</span>
+          <span class="contact-link__value">github.com/LilaBouabba</span>
+        </span>
+      </a>
+
+      <a class="contact-link" href="#hero">
+        <span class="contact-link__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+        <span class="contact-link__body">
+          <span class="contact-link__label" data-i18n="contact.loc">Localisation</span>
+          <span class="contact-link__value" data-i18n="contact.locv">Avignon (84) — mobile en France</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p>© <span id="year">2026</span> Lila Bouabba</p>
+    <p class="footer__note" data-i18n="footer.note">Conçu et codé à la main — HTML, CSS et JavaScript, sans framework.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="Revenir en haut">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6"/></svg>
+</button>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
