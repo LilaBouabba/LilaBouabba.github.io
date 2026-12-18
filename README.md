@@ -1,5 +1,7 @@
 # lilabouabba.github.io
 
+![Le champ de points du héros](assets/img/hero.gif)
+
 Portfolio de Lila Bouabba — data scientist. Du cadrage métier à la production.
 
 **[lilabouabba.github.io](https://lilabouabba.github.io/)**
@@ -37,6 +39,17 @@ volontairement irrégulier, sinon la grille moire en rasance.
 
 Partout ailleurs, la motion ne répond qu'à une action : survoler une ligne de projet écarte
 les plans de sa scène 3D. Sous `prefers-reduced-motion`, tout se fige dans son état final.
+
+![Les quatre scènes 3D des projets](assets/img/scenes.gif)
+
+Les quatre scènes sont de la perspective CSS, pas des images : des plans, des arêtes et une
+seule ligne bleue par scène. De gauche à droite — les couches d'un document et leurs citations,
+les coques d'accessibilité à 5, 10 et 15 minutes, un nuage de points et sa droite d'ajustement,
+deux agents qui s'échangent une réponse.
+
+Les deux animations de ce README ont été filmées sur le site lui-même : les images sont rendues
+par le même nuanceur et la même feuille de style, puis assemblées en GIF. Rien n'a été redessiné
+pour la vitrine.
 
 ## Travaux présentés
 
